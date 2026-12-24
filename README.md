@@ -117,7 +117,7 @@ IPL-Data-Analysis/
 
 - GitHub: [RaviTejaG45](https://github.com/RaviTejaG45)
 - LinkedIn: [Ravi Teja](https://www.linkedin.com/in/ravi-teja45/)
-- Email: [your-email@example.com](mailto:your-email@example.com)
+- Email: [your-email@example.com](mailto:ravitejaff005@gmail.com)
 
 ---
 
