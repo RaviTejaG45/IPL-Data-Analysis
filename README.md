@@ -1,6 +1,6 @@
 # IPL Data Analysis | Python • PostgreSQL • Power BI
 
-An end-to-end IPL Data Analysis project using Python, PostgreSQL, and Power BI to explore match statistics, team performance, batting and bowling trends, and match outcomes.
+An end-to-end IPL analytics project using Python, PostgreSQL, and Power BI to analyse player and team performance, uncover match trends, and deliver data-driven insights through SQL queries and interactive dashboards.
 
 ## Project Overview
 
